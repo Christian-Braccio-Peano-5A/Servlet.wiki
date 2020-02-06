@@ -3,7 +3,6 @@
 **Analisi della pagina HTML GET**
 
 `
-Codice sorgente classe Form1.java
 // legge due parametri da una form HTML (servlet6.html) col metodo GET 
 import java.io.*;
 import javax.servlet.*;
